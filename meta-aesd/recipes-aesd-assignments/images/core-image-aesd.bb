@@ -1,5 +1,8 @@
 inherit core-image
-CORE_IMAGE_EXTRA_INSTALL += "aesd-assignments openssh"
+IMAGE_INSTALL:append = " aesd-assignments"
+IMAGE_INSTALL:append = " scull"
+IMAGE_INSTALL:append = " misc-modules"
+CORE_IMAGE_EXTRA_INSTALL += "openssh"
 inherit extrausers
 # See https://docs.yoctoproject.org/singleindex.html#extrausers-bbclass
 # We set a default password of root to match our busybox instance setup
