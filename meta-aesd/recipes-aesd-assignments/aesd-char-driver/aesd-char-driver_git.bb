@@ -20,7 +20,7 @@ SRC_URI += " file://aesd-char-driver-init"
 
 # Modify these as desired
 PV = "1.0+git${SRCPV}"
-SRCREV = "b64651ad60531fb23f40dd752c2424b9cdc88c22"
+SRCREV = "4c620e2bc416ca57a6a54d10e645323c5aa854f3"
 
 S = "${WORKDIR}/git"
 
